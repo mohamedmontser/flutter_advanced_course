@@ -25,7 +25,7 @@ class OnboardingButton extends StatelessWidget {
         child: const Text(
           'Get Started',
           style: TextStyle(
-            fontSize: 20.0,
+            fontSize: 20.0 ,
             fontWeight: FontWeight.bold,
             color: Colors.white,
           ),
